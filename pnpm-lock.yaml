@@ -10,10 +10,10 @@ importers:
     dependencies:
       '@apollo/client':
         specifier: ^4.0.0
-        version: 4.3.12(graphql@16.15.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)
+        version: 4.3.12(graphql@16.16.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)
       graphql:
         specifier: ^16.3.0
-        version: 16.15.0
+        version: 16.16.0
       html-webpack-plugin:
         specifier: ^5.5.0
         version: 5.6.8(webpack@5.107.2)
@@ -4273,8 +4273,8 @@ packages:
     peerDependencies:
       graphql: ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
 
-  graphql@16.15.0:
-    resolution: {integrity: sha512-32kz9FecohDiC/tgcViwnRXM7HFBVTPiW7pHO+DikKOI5KjhU/jNULOReXsrFqt2WAYbE9xFXsTffJw6iTO8qw==}
+  graphql@16.16.0:
+    resolution: {integrity: sha512-WGNODt5x05hx391Zoqmeb5qW+4mXdkzXHWFlX5lA5i3x+ZHs79PSrBn4547uCfwOSRC0NtcBekmgQw2XS/2QQw==}
     engines: {node: ^12.22.0 || ^14.16.0 || ^16.0.0 || >=17.0.0}
 
   gtoken@7.1.0:
@@ -7311,14 +7311,14 @@ snapshots:
       call-me-maybe: 1.0.2
       js-yaml: 4.3.3
 
-  '@apollo/client@4.3.12(graphql@16.15.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)':
+  '@apollo/client@4.3.12(graphql@16.16.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)':
     dependencies:
-      '@graphql-typed-document-node/core': 3.3.0(graphql@16.15.0)
+      '@graphql-typed-document-node/core': 3.3.0(graphql@16.16.0)
       '@wry/caches': 1.0.1
       '@wry/equality': 0.5.7
       '@wry/trie': 0.5.0
-      graphql: 16.15.0
-      graphql-tag: 2.13.0(graphql@16.15.0)
+      graphql: 16.16.0
+      graphql-tag: 2.13.0(graphql@16.16.0)
       optimism: 0.18.1
       rxjs: 7.8.2
       tslib: 2.9.1
@@ -8283,9 +8283,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@graphql-typed-document-node/core@3.3.0(graphql@16.15.0)':
+  '@graphql-typed-document-node/core@3.3.0(graphql@16.16.0)':
     dependencies:
-      graphql: 16.15.0
+      graphql: 16.16.0
 
   '@grpc/grpc-js@1.14.7':
     dependencies:
@@ -12217,12 +12217,12 @@ snapshots:
 
   graphemer@1.4.0: {}
 
-  graphql-tag@2.13.0(graphql@16.15.0):
+  graphql-tag@2.13.0(graphql@16.16.0):
     dependencies:
-      graphql: 16.15.0
+      graphql: 16.16.0
       tslib: 2.9.1
 
-  graphql@16.15.0: {}
+  graphql@16.16.0: {}
 
   gtoken@7.1.0(supports-color@8.1.1):
     dependencies:
